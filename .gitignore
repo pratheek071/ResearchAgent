@@ -1,0 +1,18 @@
+# Ignore environment variables
+.env
+
+# Python-related (if using Python)
+__pycache__/
+*.pyc
+
+# NodeJS-related (if using JavaScript)
+node_modules/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Output or temporary folders
+dist/
+build/
